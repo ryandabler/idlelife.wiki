@@ -7,4 +7,4 @@ The general goal for the project is to not only be an idle-based game but to als
 [[Development/Worlds|Worlds]] - Development status of the many worlds in IdleLife
 
 ==Game==
-[[Worlds]] - A list of all the 'worlds' in IdleLife
+[[Game/Worlds|Game]] - A list of all the 'worlds' in IdleLife
