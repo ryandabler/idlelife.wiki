@@ -1,0 +1,7 @@
+=IdleLife=
+IdleLife is a project to learn both game design techniques as well as new web technologies and browser APIs. Also, it's a great way to relax and have fun building/playing an immersive game.
+
+The general goal for the project is to not only be an idle-based game but to also learn a foreign language. It is also an offline-capable game.
+
+==Development==
+[[Development/World|World]] - A list of all the 'worlds' in IdleLife
